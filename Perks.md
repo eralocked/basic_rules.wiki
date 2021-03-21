@@ -58,48 +58,69 @@ Your music is a weapon! On your turn in physical combat, you can choose to make 
 * All allies within 20 feet of you make their next attack with a bonus To Hit equal to your Perform score divided by 10.
 * All allies heal an amount of HP equal to your Perform score divided by 10.
 
-Extra Inning
+###Extra Inning
+
 Requirements: Level 5 and above
+
 You gain an extra action per turn. You can take this perk multiple times, up to 3.
 
 
-Gamma Ray Gary
+### Gamma Ray Gary
+
 The hammer is yours! Your melee attacks can be made at a range of 80 feet. If you make it at range, increase the quality of your damage dice by 2. The element of the attack changes to Electricity. You cannot use the weapon used to make the attack again unless you recall the weapon to your hand as an action or pick it back up.
 
-Heart Drum
+### Heart Drum
+
 Is it fear or rage? Either way, it’s adrenaline! When you make an Intimidate check on a hostile creature, their Spirit check to resist must be Gnarly or better.
 
-HMB
+### HMB
+
 Requirements: Spirit 7, any background without the Kid tag
+
 While not wearing a shirt, you may re-roll Block or Dodge reactions. You must accept the second roll.
 
-Millennial Syndrome
+### Millennial Syndrome
+
 Requirements: Any background without the Skilled tag
+
 You can kinda figure things out. When assisting another creature, you can make an Inspire check. If you succeed, double your assist bonus.
 
-No Wuckin’ Furries
+### No Wuckin’ Furries
+
 Requirements: Spirit 5
+
 For every 10 points of HP you are missing, you gain +10 to Dodge and Block checks.
 
-Playground Fibbing
+### Playground Fibbing
+
 Requirements: Any background with the Kid tag.
+
 You’ve got an uncle who makes video games, you swear. When you make a Deceive check, you make it at +10, and getting caught in a lie doesn’t incur negative side effects.
 
-Shrewd Negotiator
+### Shrewd Negotiator
+
 Requirements: Barter 40
+
 When bartering, you can re-roll your skill check. You must accept the second roll.
 
-SMAAAAASH!
+### SMAAAAASH!
+
 When you hit with a Called Attack, double your Called Attack bonus.
 
-The Champ
+### The Champ
+
 Requirements: Spirit 7
+
 Your damage with Bare Knuckles is now 1d8 plus 1/10 of your Unarmed Skill rounded down.
 
-The Moves
+### The Moves
+
 Requirements: Speed 7
+
 Gain +3 reactions.
 
-Turbo!
+### Turbo!
+
 Requirements: Speed 5
+
 High speed, low drag! For one turn, you gain half as many Actions as you have Reactions. Your Reactions are reduced to 1.
