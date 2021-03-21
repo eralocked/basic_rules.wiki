@@ -43,4 +43,5 @@ During social combat, if you do not contribute to the argument, you may make a r
 * A Melee, Survival, or Healing check to note scars, wounds, or other injuries.
 * A Psychic check to read an enemy's mind.
 * An Intimidate check to bully an opponent.
+
 Advantages gleaned add anywhere from 10 to 50 to the argument roll if used. Advantages can only be used once.
