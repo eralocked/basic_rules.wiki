@@ -58,7 +58,7 @@ Your music is a weapon! On your turn in physical combat, you can choose to make 
 * All allies within 20 feet of you make their next attack with a bonus To Hit equal to your Perform score divided by 10.
 * All allies heal an amount of HP equal to your Perform score divided by 10.
 
-###Extra Inning
+### Extra Inning
 
 Requirements: Level 5 and above
 
