@@ -1,4 +1,3 @@
-EMOTIONS
 Your emotional state has an impact, both positive and negative, on your performance. After a long rest, your emotional state is Neutral, unless otherwise dictated by GM. When you are subjected to something that changes your emotional state, you may make a Spirit check to resist it. You may also decline the check to take the emotion without challenge.
 
 Your Emotional state is a result of the 4 basic emotions: Happiness, Anger, Surprise, and Jealousy. When you take Emotional Damage of any of these types, it is not recorded as a loss to your Hit Points, but rather your Emotion Points. If you have 10 points in any Emotion, you are currently under the effects of that Emotion. Likewise, if you have -10 points in any Emotion, you are currently under the effects of its inverse.
