@@ -10,10 +10,10 @@ Your maximum heal dice is ((Spirit)d8).
 
 Default skill values are displayed by the skill name, along with the relevant attribute. Skill values are increased by their relevant attribute by 1.
 
-Choose a background. Apply the relevant score increases and remember your background perk.
+Choose a [Background](https://github.com/eralocked/basic_rules/wiki/Backgrounds). Apply the relevant score increases and remember your background perk.
 
 You start with 1 weapon of your choice under X rarity.
 
 You start with 3 psychic powers of your choosing for which you meet the requirements.
 
-After doing all this, take 1 perk.
+After doing all this, take 1 [perk](https://github.com/eralocked/basic_rules/wiki/Perks).
