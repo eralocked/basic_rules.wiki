@@ -7,8 +7,8 @@ Personal Perks change how your character functions in a variety of ways. One is 
 Some perks change upon progress in the campaign. You may take these at any time you would normally gain a perk. These perks level up outside of character progression with their own requirements for progress.
 
 
-### Perks Appendix
-Personal Perks
+# Perks Appendix
+##Personal Perks
 All In
 Requirements: Unarmed 30
 You’ve learned how to put everything into a punch. When making an unarmed attack, you can force the attack to do maximum damage. You take an amount of damage equal to your Spirit score.
