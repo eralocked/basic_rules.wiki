@@ -8,7 +8,7 @@ Some perks change upon progress in the campaign. You may take these at any time 
 
 
 # Perks Appendix
-##Personal Perks
+## Personal Perks
 
 All In
 Requirements: Unarmed 30
