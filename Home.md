@@ -3,3 +3,5 @@
 [Character Creation](https://github.com/eralocked/basic_rules/wiki/Character-Creation)
 
 [Leveling Up](https://github.com/eralocked/basic_rules/wiki/Leveling-Up)
+
+[Perks](https://github.com/eralocked/basic_rules/wiki/Perks)
