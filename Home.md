@@ -1,1 +1,1 @@
-Welcome to the Eralocked Rules wiki!
+# Welcome to the Eralocked Rules wiki!
