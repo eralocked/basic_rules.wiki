@@ -1,6 +1,6 @@
 Your emotional state has an impact, both positive and negative, on your performance. After a long rest, your emotional state is Neutral, unless otherwise dictated by GM. When you are subjected to something that changes your emotional state, you may make a Spirit check to resist it. You may also decline the check to take the emotion without challenge.
 
-Your Emotional state is a result of the 4 basic emotions: Happiness, Anger, Surprise, and Jealousy. When you take Emotional Damage of any of these types, it is not recorded as a loss to your Hit Points, but rather your Emotion Points. If you have 10 points in any Emotion, you are currently under the effects of that Emotion. Likewise, if you have -10 points in any Emotion, you are currently under the effects of its inverse.
+Your Emotional state can be changed by a number of things, from environmental traps to enemy attacks and even events during your quest.
 
 Emotions can be cleared from you by certain Psychic Powers or by the Pollyanna background's special perk.
 
@@ -15,4 +15,7 @@ Listed below are the Emotional States you can experience within Eralocked.
 * Fear: You must make a Spirit check at the start of your turn. If you succeed, you may operate as normal. If you fail, you can only move that turn, and you must move as far as you can away from any perceived threat. You add double your level to Dodge checks.
 * Sad: You receive half as much healing as you normally would, but attacks made against you lose your level to their checks. In social combat, you cannot glean advantages, but advantages cannot be gleaned against you.
 * Trust: When you are near an ally, you both add half your level to skill checks. When your ally is the target of an attack that can also target you, you may choose to replace them as the target. If you do, the damage roll is made twice, taking the higher result.
-* Anxiety: You cannot be surprised in combat. You subtract your level from skill checks. 
+* Anxiety: You cannot be surprised in combat. You subtract your level from skill checks.
+
+--TODO--
+mental illness
