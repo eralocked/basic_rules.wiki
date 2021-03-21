@@ -2,7 +2,7 @@ Backgrounds impart some skill score increases as well as giving a unique perk. F
 
 # Psychic
 
-## Martial Psy
+### Martial Psy
 
 A student of martial arts (or at least a fan of the movies), your prowess with the fist and the mind are unparalleled, though you've become a bit picky as a result. +10 to Psychic, Unarmed, and Insight, -10 to Melee. You may only heal outside of combat by resting or eating vegetarian food. On your turn in combat, you may stop and focus, healing either 1d6 HP or PP.
 
