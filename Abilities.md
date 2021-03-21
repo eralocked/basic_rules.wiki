@@ -1,13 +1,13 @@
 ## Melee
-Your combat prowess with close ranged weapons. These are distinct from unarmed weapons, which all fit over your fist. You will most often use this to determine if a melee attack hits.
+Your combat prowess with close ranged weapons. These are distinct from unarmed weapons, which all fit over your fist. You will most often use this to determine if a melee Called Attack hits.
 ## Ranged
-Your combat prowess with a longer ranged weapon. You will most often use this to determine if a ranged attack hits.
+Your combat prowess with a longer ranged weapon. You will most often use this to determine if a ranged Called Attack hits.
 ## Thrown
-Your combat prowess with thrown weapons and objects. You will most often use this to determine if a thrown attack hits.
+Your combat prowess with thrown weapons and objects. You will most often use this to determine if a thrown Called Attack hits.
 ## Psychic
-Your combat prowess with psychic attacks. This is most often used for determining if a Psychic Power hits.
+Your combat prowess with psychic attacks. This is most often used for determining if a Called Attack Psychic Power hits.
 ## Unarmed
-Your combat prowess with punching attacks. This is most often used for determining if an unarmed attack hits.
+Your combat prowess with punching attacks. This is most often used for determining if an unarmed Called Attack hits.
 ## Dodge
 Your ability to dodge incoming attacks. This is used for the Dodge reaction as well as avoiding certain traps.
 ## Block
