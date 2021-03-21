@@ -1,0 +1,19 @@
+All attribute scores start at 1. You have 35 additional points to spend on attributes. No attribute can be higher than 10. You have 20 points to spend on Abilities.
+
+Your starting HP is 20 + Spirit + Strength.
+
+Your starting PP is (10 + Smarts)
+
+Your starting initiative is your Speed score.
+
+Your maximum heal dice is ((Spirit)d8).
+
+Default skill values are displayed by the skill name, along with the relevant attribute. Skill values are increased by their relevant attribute by 1.
+
+Choose a background. Apply the relevant score increases and remember your background perk.
+
+You start with 1 weapon of your choice under X rarity.
+
+You start with 3 psychic powers of your choosing for which you meet the requirements.
+
+After doing all this, take 1 perk.
