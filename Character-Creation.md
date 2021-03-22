@@ -8,7 +8,11 @@ Your starting Influence is (10 + Suave).
 
 Your starting Social HP is 20 + Suave.
 
-Your starting initiative is your Speed score.
+Your starting initiative is your Sight score.
+
+Your starting movement is your Speed score.
+
+You start with an amount of reactions equal to your Skill score.
 
 Your maximum heal dice is ((Spirit)d8).
 
