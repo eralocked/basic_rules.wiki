@@ -2,7 +2,9 @@ All attribute scores start at 1. You have 35 additional points to spend on attri
 
 Your starting HP is 20 + Spirit + Strength.
 
-Your starting PP is (10 + Smarts)
+Your starting PP is (10 + Smarts).
+
+Your starting Influence is (10 + Suave).
 
 Your starting initiative is your Speed score.
 
