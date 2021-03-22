@@ -2,17 +2,23 @@ Social Powers are tricks of speech you have developed and your general approach 
 
 To use a Social Power, subtract its cost from your Influence and follow its effects.
 
-Divine Fervor: You launch into a passionate appeal to religion. Your allies are inspired and enemies cowed. Allies gain advantage on charisma checks made until their next social action. Enemies suffer disadvantage.
+### Fervent Belief 
+Let's talk theory! Social actions on allies require one level of success higher to be successful, and social actions on enemies require one level of success lower to be successful.
 
-Religious Allegory: Everyone feels comforted, and a little bit better about the situation. The target’s IS score increases by your wisdom modifier. The target optionally makes a wisdom saving throw with a DC equal to 8+prof+your Wis to prevent this.
+### Encouragement 
+You're all gonna make it, and you'll make sure of that. Your allies recover 1d6 + 1/10 your Inspire ability rounded down.
 
-Stoic Wisdom: With but an utterance, you can share your worldly wisdom. The target’s IS score increases by your wisdom modifier.
+### Wise Words 
+You've been around the block a few times and know what's what. Your allies reduce incoming Social damage by 1/10 your Inspire skill rounded down.
 
-Folksy Anecdote: You can relate almost anything to your youth growing up back in the country. Allied listeners gain a bonus to their IS score equal to half your wisdom modifier.
+### Turncoat
+They don't really like those guys anyways, and you're gonna convince them of that. Target takes 1d8 + 1/10 of your Charm skill rounded down in Social Damage. If their HP is reduced to 0, they regain 1/2 their maximum Social HP and become allied to you. After the encounter, they leave.
 
-Cut Off: You can immediately negate someone’s Social Action prior to its effects. You Take Control, and are able to use one of your own if you’d like. The person you cut off has their IS dropped by 5-your cha mod.
+### Interruption
+Moo! Negate someone else's Social Power before it resolves. This requires 1 reaction.
 
-Interesting Anecdote: Allied listeners have their IS increased by half your intelligence bonus.
+### The Beans
+Spill em!
 
 You Have Got To Meet: You can introduce people to one another. If this is the first time you have the target, you can usually find a common friend, relation, associate, or neighbor. Characters always start with an IS 20 points higher than normal with you for your first introduction.
 
