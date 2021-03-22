@@ -72,7 +72,7 @@ Tags: Urbex,  Talented
 
 You're trained in thievery, and your unassuming nature means people often overlook you. +10 to Traps and Sneak. You may use thief's tools.
 
-Tags: Urbex, Skilled
+Tags: Urbex, Crime
 
 
 # Social
