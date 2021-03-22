@@ -33,15 +33,4 @@ Combat is over when all enemies are defeated or flee.
 
 ## Social Combat
 
-Each party adds their Suave scores together. This total is Social HP.
 
-Each turn, each party makes an argument. The argument can be made by one or more party members. If multiple people make the argument, each player makes a skill check relevant to the argument. The average of all successes is used as the party’s attack. The opposing party makes a counterargument using relevant skills, which is then also averaged. Lowest average wins, and the loser takes the argument leader’s Suave score in Social Damage.
-
-Arguments can be made at a single creature, in which case the individual makes the counterargument alone. The loser’s party still takes Social Damage as though it were levied at the entire group.
-
-During social combat, if you do not contribute to the argument, you may make a relevant skill check (decided by DM) to glean an advantage. The advantage gleaned could be anything. For instance:
-* A Melee, Survival, or Healing check to note scars, wounds, or other injuries.
-* A Psychic check to read an enemy's mind.
-* An Intimidate check to bully an opponent.
-
-Advantages gleaned add anywhere from 10 to 50 to the argument roll if used. Advantages can only be used once.
