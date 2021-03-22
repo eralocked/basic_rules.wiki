@@ -1,4 +1,6 @@
-Social Powers are tricks of speech you have developed and your general approach to handling people. While most commonly used in 
+Social Powers are tricks of speech you have developed and your general approach to handling people. While most commonly used in social combat, these can also be used in physical combat or peaceful situations.
+
+To use a Social Power, subtract its cost from your Influence and follow its effects.
 
 Divine Fervor: You launch into a passionate appeal to religion. Your allies are inspired and enemies cowed. Allies gain advantage on charisma checks made until their next social action. Enemies suffer disadvantage.
 
