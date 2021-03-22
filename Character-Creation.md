@@ -16,4 +16,6 @@ You start with 1 weapon of your choice under X rarity.
 
 You start with 3 psychic powers of your choosing for which you meet the requirements.
 
+You start with a number of social actions equal to your suave score.
+
 After doing all this, take 1 [perk](https://github.com/eralocked/basic_rules/wiki/Perks).
