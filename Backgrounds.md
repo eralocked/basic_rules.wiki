@@ -87,7 +87,13 @@ Tags: Social, Tech
 
 You're a little squeamish, to say the least. +10 to all Social skills, -10 to all combat skills. As a reaction in Social Combat, if you fail a roll, you may reroll it. You can do this a number of times equal to your Suave score, regaining your uses after a long rest.
 
-Tags: Urbex, Pacifist
+Tags: Social, Pacifist
+
+### Con Artist
+
+These returns are gonna be yuuuuuuge. +10 to Charm and Steal. When you use a Social Power successfully, you regain 1 Influence.
+
+Tags: Social, Crime
 
 
 # Other
