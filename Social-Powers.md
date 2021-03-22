@@ -1,0 +1,1 @@
+Social Powers are tricks of speech you have developed and your general approach to handling people. 
