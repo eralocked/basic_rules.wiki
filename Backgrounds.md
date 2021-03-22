@@ -62,12 +62,6 @@ You're smart, but all this psychic stuff flies right over your head. +5 to Scien
 
 Tags: Urbex, Intelligence
 
-### Natural Pacifist
-
-You're a little squeamish, to say the least. +10 to all Social skills, -10 to all combat skills. As a reaction in Social Combat, if you fail a roll, you may reroll it. You can do this a number of times equal to your Suave score, regaining your uses after a long rest.
-
-Tags: Urbex, Social
-
 ### Fledgling Musician
 
 You're looking for inspiration and somehow ended up here. +10 to Perform and Inspire. You start with a musical instrument of your choosing, to include your voice.
@@ -80,11 +74,21 @@ You're trained in thievery, and your unassuming nature means people often overlo
 
 Tags: Urbex, Skilled
 
+
+# Social
+
 ### Content Creator
 
 You have an online show, either with Spasm or OurScreen, and share what you find with others. +10 to any two skills of your choosing. Choose either Spasm or OurScreen. If you choose Spasm, you get additional pay per combat. If you choose OurScreen, you get additional pay after clearing a dungeon.
 
-Tags: Urbex, Social
+Tags: Social, Tech
+
+### Natural Pacifist
+
+You're a little squeamish, to say the least. +10 to all Social skills, -10 to all combat skills. As a reaction in Social Combat, if you fail a roll, you may reroll it. You can do this a number of times equal to your Suave score, regaining your uses after a long rest.
+
+Tags: Urbex, Pacifist
+
 
 # Other
 
