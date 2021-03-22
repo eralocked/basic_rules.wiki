@@ -1,3 +1,19 @@
+Ability checks are made by rolling a d100 against your Ability score. All Ability scores start at 20, with the exceptions of Unarmed, which starts at 30, and both Psychic and Survival, which start at 10.
+
+Sometimes, you may be called to make a Luck check. This is simply a d100 roll at Ability level 50. There may be additional bonuses or penalties to consider as per your DM.
+
+If you are called to make a check based on an attribute score, your Ability level is simply your attribute score multiplied by 10.
+
+Some actions may be harder to do and will need a higher Ability score to perform normally. If a task is harder (as determined by DM), your check will need to beat a harder roll, determined by taking a fraction of your normal score.
+
+A Gnarly success is equal to or under half your score.
+A Radical success is equal to or under one fifth your normal score.
+Likewise, if you roll under your Gnarly or Radical scores for a normal task, you may enjoy additional benefits to what you originally set out to do.
+
+Some checks are made against other skill rolls, called Opposed Skill Checks. When making these checks, you compare levels of success first. The highest level of success wins. If you both roll the same level of success, compare the number rolled. The lower roll wins.
+
+You may assist with skill checks as well. To do so, make an Inspire check or the same check your target is making. If you succeed, subtract 1/10 of the skill you rolled from your target’s roll.
+
 ## Melee
 Your combat prowess with close ranged weapons. These are distinct from unarmed weapons, which all fit over your fist. You will most often use this to determine if a melee Called Attack hits.
 ## Ranged
