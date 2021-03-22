@@ -2,6 +2,8 @@ Social Powers are tricks of speech you have developed and your general approach 
 
 To use a Social Power, subtract its cost from your Influence and follow its effects.
 
+To resist a Social Power, make a Spirit check. Highest level of success wins. If both have the same level of success, the lower roll wins.
+
 ### Fervent Belief 
 Let's talk theory! Social actions on allies require one level of success higher to be successful, and social actions on enemies require one level of success lower to be successful.
 
@@ -12,13 +14,13 @@ You're all gonna make it, and you'll make sure of that. Your allies recover 1d6 
 You've been around the block a few times and know what's what. Your allies reduce incoming Social damage by 1/10 your Inspire skill rounded down.
 
 ### Turncoat
-They don't really like those guys anyways, and you're gonna convince them of that. Target takes 1d8 + 1/10 of your Charm skill rounded down in Social Damage. If their HP is reduced to 0, they regain 1/2 their maximum Social HP and become allied to you. After the encounter, they leave.
+They don't really like those guys anyways, and you're gonna convince them of that. Make a Charm ability check. On success, target takes 1d8 + 1/10 of your Charm skill rounded down in Social Damage. If their HP is reduced to 0, they regain 1/2 their maximum Social HP and become allied to you. After the encounter, they leave. Humans take damage from this power, but are not subject to conversion.
 
 ### Interruption
 Moo! Negate someone else's Social Power before it resolves. This requires 1 reaction.
 
 ### The Beans
-Spill em!
+Spill em! 
 
 You Have Got To Meet: You can introduce people to one another. If this is the first time you have the target, you can usually find a common friend, relation, associate, or neighbor. Characters always start with an IS 20 points higher than normal with you for your first introduction.
 
