@@ -6,7 +6,7 @@ Your starting PP is (10 + Smarts).
 
 Your starting Influence is (10 + Suave).
 
-Your starting Social HP is 20 + Suave.
+Your starting Social HP is 20 + Suave + Sight.
 
 Your starting initiative is your Sight score.
 
