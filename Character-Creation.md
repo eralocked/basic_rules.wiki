@@ -16,7 +16,7 @@ You start with an amount of reactions equal to your Skill score.
 
 Your maximum heal dice is ((Spirit)d8).
 
-Default skill values are displayed by the skill name, along with the relevant attribute. Skill values are increased by their relevant attribute by 1.
+Default ability values are displayed by the ability name, along with the relevant attribute. Ability values are increased by their relevant attribute by 1.
 
 Choose a [Background](https://github.com/eralocked/basic_rules/wiki/Backgrounds). Apply the relevant score increases and remember your background perk.
 
