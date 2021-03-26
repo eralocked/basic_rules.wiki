@@ -2,7 +2,7 @@ Social Powers are tricks of speech you have developed and your general approach 
 
 To use a Social Power, subtract its cost from your Influence and follow its effects.
 
-To resist a Social Power, make a Spirit check. Highest level of success wins. If both have the same level of success, the lower roll wins.
+To resist a Social Power, make a Charm check. Highest level of success wins. If both have the same level of success, the lower roll wins.
 
 ### Fervent Belief 
 Let's talk theory! Social actions on allies require one level of success higher to be successful, and social actions on enemies require one level of success lower to be successful.
