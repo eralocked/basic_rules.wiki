@@ -1,16 +1,8 @@
 WEAPON APPENDIX
 Melee
 
-
-
-
-Name
-Type
-Damage
-Properties
-Ammunition
-Knife
-Melee/Thrown
+# Knife
+### Melee/Thrown
 1d6
 ---
 ---
