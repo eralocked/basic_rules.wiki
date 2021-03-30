@@ -2,6 +2,7 @@ WEAPON APPENDIX
 Melee
 
 # Knife
+
 Melee/Thrown
 1d6
 ---
