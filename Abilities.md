@@ -50,8 +50,12 @@ Your ability to comprehend higher concepts. You can use this as a general skill 
 Your ability to interact and interface with technology. Make a Tech skill check to use a computer or cellphone for something more advanced than general use. If you have the Wrench Wizard background, this skill becomes a combat skill.
 ## Survival
 Your ability to survive deadly blows and thrive in the wild. When scrounging for food and water or when making temporary shelter, make a Survival check to determine how much you find or the quality of your shelter. You will also make Survival checks to stay alive when fallen.
+## Parkour
+Your ability to move quick and jump all nimbly bimbly. Successful Parkour checks can be used to jump from ledge to ledge, climb vertical surfaces, sprint away from a threat, or any other such demanding physical feat.
+## Urbanautics
+Your ability to navigate city streets and building interiors. Successful Urbanautics checks can be used to reason through where you are, read maps and directories, and navigate the wilds.
 ## Insight
-Your ability to detect lies and understand how someone’s personality works, to include your own. Successful Insight checks can be used to glean glean lies from other people or to put two and two together while you think.
+Your ability to detect lies and understand how someone’s personality works, to include your own. Successful Insight checks can be used to glean lies from other people or to put two and two together while you think.
 ## Charm
 Your ability to flirt and woo. Successful Charm checks can be used to help infatuate people who may be interested in you.
 ## Deceive
