@@ -35,36 +35,42 @@ Your ability to perform first aid treatment and restore health. When you stop to
 
 ## Sneak
 Your ability to move stealthily and conceal your movements. This is mostly used while out of combat, but while in combat, you can make a Sneak check to move unseen. You can only do this while creatures you are trying to sneak away from cannot see you. If you succeed, you may move up to half your normal movement speed. You must succeed this check every round you wish to sneak. A successful attack made while sneaking is treated as a successful Called Attack with a normal success level, and sneaking ends.
+
 ## Lockpick
 Your ability to open locks without a key. A successful lockpick check can open a locked door, hack into a computer, or any other such thing. This skill check will often have penalties depending on the difficulty of the lock.
+
 ## Steal
 Your ability to take things that aren’t yours without anyone noticing. While you aren’t noticed by a creature, you can make a Steal check to take items from them. If you are noticed by a creature, you must succeed with either a Gnarly or Radical success to take it unnoticed.
 
 ## Traps
 Your ability to lay traps and recognize traps in the area. Make a Traps skill check to search for and recognize traps. You may also make Traps checks to disarm them and plant traps of your own.
+
 ## Investigate
 Your ability to search for hidden objects and clues. When you are actively looking for something, make an Investigate check. Your level of success can have an impact on what exactly you find.
+
 ## Science
 Your ability to comprehend higher concepts. You can use this as a general skill check to either determine if your character knows how something works or to learn how something works.
+
 ## Tech
 Your ability to interact and interface with technology. Make a Tech skill check to use a computer or cellphone for something more advanced than general use. If you have the Wrench Wizard background, this skill becomes a combat skill.
+
 ## Survival
 Your ability to survive deadly blows and thrive in the wild. When scrounging for food and water or when making temporary shelter, make a Survival check to determine how much you find or the quality of your shelter. You will also make Survival checks to stay alive when fallen.
+
 ## Parkour
 Your ability to move quick and jump all nimbly bimbly. Successful Parkour checks can be used to jump from ledge to ledge, climb vertical surfaces, sprint away from a threat, or any other such demanding physical feat.
+
 ## Urbanautics
 Your ability to navigate city streets and building interiors. Successful Urbanautics checks can be used to reason through where you are, read maps and directories, and navigate the wilds.
+
 ## Insight
 Your ability to detect lies and understand how someone’s personality works, to include your own. Successful Insight checks can be used to glean lies from other people or to put two and two together while you think.
+
 ## Charm
-Your ability to flirt and woo. Successful Charm checks can be used to help infatuate people who may be interested in you.
-## Deceive
-Your ability to tell big fat lies. Successful Deceive checks can be used to hide the truth from someone who may be trying to find it.
-## Intimidate
-Your ability to impose yourself upon others. Successful Intimidate checks can be used to threaten others into your way of thinking, or at least to get them out of the way. To resist an Intimidate check, you must have a lower roll or a greater success on a Spirit check.
-## Barter
-Your ability to haggle and trade. Barter checks can be made to negotiate prices and get better deals for yourself.
-## Inspire
-Your ability to draw out the potential in others. Successful Inspire checks can reduce the difficulty of tasks for others or push them beyond their normal limits. On a normal success, add 1/4 your Inspire skill. On a gnarly success, add ½ your Inspire skill. On a radical success, add your Inspire skill.
+Your ability to flirt and woo. Successful Charm checks can be used to help infatuate people who may be interested in you and win people over with kindness. This is also used as a combat skill when using certain Social Powers.
+
+## Coerce
+Your ability to browbeat and bully people. Successful Coerce checks can be used to establish dominance in social situations. This is also used as a combat skill when using certain Social Powers.
+
 ## Perform
 Your ability to do creative things, like acting or music.
