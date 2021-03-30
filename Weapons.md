@@ -5,8 +5,8 @@ Melee
 
 Melee/Thrown
 1d6
----
----
+
+
 Baseball bat
 Melee
 1d6
