@@ -1,5 +1,4 @@
-WEAPON APPENDIX
-Melee
+### Melee
 
 [Knife](https://github.com/eralocked/basic_rules/wiki/Knife)
 
