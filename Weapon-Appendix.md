@@ -4,32 +4,17 @@
 
 
 [Baseball Bat](https://github.com/eralocked/basic_rules/wiki/Baseball-bat)
----
-Electrosword
-Melee
-1d6/1d10
-Switch
----/2 AA
-Frying Pan
-Melee
-1d6
-Utility
----
-Hammer
-Melee
-1d6
-Utility
----
-Lasersword
-Melee
-1d4/1d12
-Switch
----/2 E-Cell
-Sword
-Melee
-1d8
----
----
+
+[Electrosword](https://github.com/eralocked/basic_rules/wiki/Electrosword)
+
+[Frying Pan](https://github.com/eralocked/basic_rules/wiki/Frying-pan)
+
+[Hammer](https://github.com/eralocked/basic_rules/wiki/Hammer)
+
+[Lasersword](https://github.com/eralocked/basic_rules/wiki/Lasersword)
+
+[Sword](https://github.com/eralocked/basic_rules/wiki/Sword)
+
 Bare Knuckle
 Unarmed
 (Spirit)/2
