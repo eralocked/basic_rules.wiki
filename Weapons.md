@@ -1,16 +1,10 @@
 WEAPON APPENDIX
 Melee
 
-# Knife
-
-Melee/Thrown
-1d6
+[Knife](https://github.com/eralocked/basic_rules/wiki/Knife)
 
 
-Baseball bat
-Melee
-1d6
-Reflex
+[Baseball Bat](https://github.com/eralocked/basic_rules/wiki/Baseball_bat)
 ---
 Electrosword
 Melee
