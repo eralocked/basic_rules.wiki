@@ -4,7 +4,7 @@ Melee
 [Knife](https://github.com/eralocked/basic_rules/wiki/Knife)
 
 
-[Baseball Bat](https://github.com/eralocked/basic_rules/wiki/Baseball_bat)
+[Baseball Bat](https://github.com/eralocked/basic_rules/wiki/Baseball-bat)
 ---
 Electrosword
 Melee
